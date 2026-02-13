@@ -1,7 +1,7 @@
 # Détection des Fake News par Deep Learning  
 ## BiGRU + Attention avec FastText
 
-**Auteur :** Ed-drissiya EL-ALLALY  
+**Auteur :** Ayyoub ait mansour  
 **Programme :** Master IA & Data Science  
 
 ---
