@@ -6,17 +6,17 @@
 
 ---
 
-# 1️⃣ Introduction
+# 1️ Introduction
 
 La diffusion rapide des fake news sur Internet représente un problème sociétal majeur.  
 Elles influencent l’opinion publique, manipulent l’information et impactent les décisions politiques et sociales.
 
-🎯 **Objectif :**  
+ **Objectif :**  
 Développer un modèle Deep Learning capable de détecter automatiquement les fake news à partir de textes.
 
 ---
 
-# 2️⃣ Représentation des Textes
+# 2️ Représentation des Textes
 
 ## Comparaison des Embeddings
 
@@ -27,7 +27,7 @@ Développer un modèle Deep Learning capable de détecter automatiquement les fa
 | BERT        | ✅ | ❌ | Élevé  | 0.96 |
 | **FastText**| ✅ | ✅ | Faible | **0.99** |
 
-### ✔ Justification du choix FastText
+###  Justification du choix FastText
 
 - Gestion des mots rares  
 - Utilisation des sous-mots  
@@ -36,7 +36,7 @@ Développer un modèle Deep Learning capable de détecter automatiquement les fa
 
 ---
 
-# 3️⃣ Architecture du Modèle
+# 3️ Architecture du Modèle
 
 ## Pipeline
 
@@ -52,9 +52,9 @@ Couche Sigmoid (Classification binaire)
 
 ---
 
-# 4️⃣ Détails Techniques
+# 4️ Détails Techniques
 
-## 🔹 Prétraitement
+##  Prétraitement
 
 - Séquence maximale : 300 mots  
 - Padding si texte court  
@@ -62,7 +62,7 @@ Couche Sigmoid (Classification binaire)
 
 ---
 
-## 🔹 Couche Embedding
+##  Couche Embedding
 
 - Vecteurs 300 dimensions  
 - FastText pré-entraîné  
@@ -70,7 +70,7 @@ Couche Sigmoid (Classification binaire)
 
 ---
 
-## 🔹 Couche BiGRU
+##  Couche BiGRU
 
 - GRU forward (gauche → droite)  
 - GRU backward (droite → gauche)  
@@ -78,7 +78,7 @@ Couche Sigmoid (Classification binaire)
 
 ---
 
-## 🔹 Mécanisme d’Attention
+##  Mécanisme d’Attention
 
 - Calcule un poids par mot  
 - Accent sur mots informatifs  
@@ -87,7 +87,7 @@ Couche Sigmoid (Classification binaire)
 
 ---
 
-# 5️⃣ Hyperparamètres
+# 5️ Hyperparamètres
 
 - Optimiseur : Adam (lr = 2e-4)  
 - Batch size : 32  
@@ -97,9 +97,9 @@ Couche Sigmoid (Classification binaire)
 
 ---
 
-# 6️⃣ Résultats
+# 6️ Résultats
 
-## 🔹 Métriques
+##  Métriques
 
 - Accuracy : **0.999**
 - F1-Score : **0.994**
@@ -108,7 +108,7 @@ Couche Sigmoid (Classification binaire)
 
 ---
 
-## 🔹 Matrice de Confusion (2000 échantillons test)
+##  Matrice de Confusion (2000 échantillons test)
 
 |               | Prédit Real | Prédit Fake |
 |--------------|-------------|-------------|
@@ -122,7 +122,7 @@ Couche Sigmoid (Classification binaire)
 
 ---
 
-# 7️⃣ Comparaison avec l'État de l'Art
+# 7️ Comparaison avec l'État de l'Art
 
 | Modèle | Accuracy |
 |--------|----------|
@@ -135,7 +135,7 @@ Couche Sigmoid (Classification binaire)
 
 ---
 
-# 8️⃣ Analyse des Courbes
+# 8️ Analyse des Courbes
 
 - Train Loss ↓ jusqu’à 0.02  
 - Validation Loss stabilisée ~0.01  
@@ -149,7 +149,7 @@ Couche Sigmoid (Classification binaire)
 
 ---
 
-# 9️⃣ Conclusion
+# 9️ Conclusion
 
 Ce projet démontre que la combinaison :
 
@@ -163,7 +163,7 @@ L’intelligence artificielle constitue ainsi un outil efficace pour lutter cont
 
 ---
 
-# 🔟 Perspectives
+#  Perspectives
 
 - Intégration BERT fine-tuned  
 - Déploiement API Flask / FastAPI  
@@ -172,7 +172,7 @@ L’intelligence artificielle constitue ainsi un outil efficace pour lutter cont
 
 ---
 
-# 📌 Technologies Utilisées
+# Technologies Utilisées
 
 - Python  
 - TensorFlow / Keras  
@@ -182,7 +182,7 @@ L’intelligence artificielle constitue ainsi un outil efficace pour lutter cont
 
 ---
 
-# 📚 Références
+#  Références
 
 - Mikolov et al., Word2Vec  
 - Pennington et al., GloVe  
